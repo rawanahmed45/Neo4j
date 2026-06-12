@@ -1,0 +1,9 @@
+source_id,target_id,relationship_type,property_key,property_value
+6,1,MANAGES,since,2018
+1,2,MANAGES,since,2021
+1,3,MANAGES,since,2022
+1,5,MANAGES,since,2023
+2,3,FRIENDS_WITH,,"strength,high"
+3,5,FRIENDS_WITH,,"strength,medium"
+2,4,MENTORS,topic,Python
+5,4,MENTORS,topic,SQL
